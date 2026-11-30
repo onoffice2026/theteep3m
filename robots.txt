@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://onoffice2026.github.io/theteep3m/sitemap.xml
